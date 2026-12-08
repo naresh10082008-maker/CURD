@@ -1,7 +1,6 @@
-<img width="1915" height="945" alt="Screenshot 2026-12-08 091238" src="https://github.com/user-attachments/assets/680f80f9-7589-4bf3-8755-a67116ceb48d" />
-<img width="1915" height="967" alt="Screenshot 2026-12-08 091142" src="https://github.com/user-attachments/assets/2e091d61-9117-4af1-951d-aa8f2bc16a1b" />
+
 # EX.No: 03 DEVELOP A DJANGO-BASED CRUD APPLICATION
-## Date:
+## Date: 08-12-2026
 ## AIM
 
 To develop a Django-based web application that performs CRUD (Create, Read, Update, and Delete) operations on student records.
